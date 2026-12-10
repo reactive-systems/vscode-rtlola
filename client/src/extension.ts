@@ -1,10 +1,5 @@
 import * as path from "path";
-import {
-  workspace as Workspace,
-  window as Window,
-  ExtensionContext,
-  OutputChannel,
-} from "vscode";
+import { window as Window, ExtensionContext, OutputChannel } from "vscode";
 
 import {
   LanguageClient,
@@ -12,7 +7,7 @@ import {
   TransportKind,
 } from "vscode-languageclient/node";
 
-let defaultClient: LanguageClient;
+let defaultClient: LanguageClient | undefined;
 
 export function activate(context: ExtensionContext) {
   const module = context.asAbsolutePath(path.join("dist", "server.js"));
@@ -39,6 +34,6 @@ export function activate(context: ExtensionContext) {
   defaultClient.start();
 }
 
-export function deactivate(): Thenable<void> {
-  return defaultClient.stop();
+export function deactivate(): Thenable<void> | undefined {
+  return defaultClient?.stop();
 }
