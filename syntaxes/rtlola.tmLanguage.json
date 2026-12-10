@@ -475,7 +475,7 @@
         },
         {
           "comment": "Aggregation operation",
-          "match": "\\b(using)\\s*:\\s*(sum|count|integral|average|avg|min|max|argmin|argmax|disjunction|exists|conjunction|forall|last|variance|var|covariance|cov|standard_deviation|sd|median|med|pctl[0-9]+|true_ratio|trueRatio|ratio)\\b",
+          "match": "\\b(using)\\s*:\\s*(sum|count|integral|average|avg|min|max|argmin|argmax|disjunction|exists|conjunction|forall|last|variance|var|covariance|cov|standard_deviation|sd|median|med|pctl[0-9]+|true_ratio|trueRatio|ratio|linear|polyreg)\\b",
           "captures": {
             "2": {
               "name": "support.function.rtlola"
@@ -489,6 +489,19 @@
               "name": "keyword.operator.access"
             }
           }
+        },
+        {
+          "match": "\\.(predict)\\(",
+          "captures": {
+            "1": {
+              "name": "keyword.operator.access"
+            }
+          }
+        },
+        {
+          "comment": "Status of a query, e.g., `QueryStatus::Finished`",
+          "match": "\\bQueryStatus::(Finished|Error)\\b",
+          "name": "constant.language.rtlola"
         },
         {
           "match": "\\.(offset)\\(",
