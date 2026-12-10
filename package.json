@@ -2,7 +2,7 @@
     "name": "rtlola",
     "displayName": "rtlola",
     "description": "Support for the stream-based specification language RTLola",
-    "version": "0.3.0",
+    "version": "0.4.0",
     "publisher": "rtlola-team",
     "icon": "rtlola_icon.png",
     "engines": {
@@ -11,7 +11,8 @@
     "categories": [
         "Programming Languages",
         "Snippets",
-        "Linters"
+        "Linters",
+        "Formatters"
     ],
     "activationEvents": [
         "onLanguage:rtlola"
@@ -48,13 +49,7 @@
             "type": "object",
             "title": "RTLola configuration",
             "properties": {
-                "rtlolaLS.maxNumberOfProblems": {
-                    "scope": "resource",
-                    "type": "number",
-                    "default": 100,
-                    "description": "Controls the maximum number of problems produced by the server."
-                },
-                "rtlolaLS.trace.server": {
+                "rtlola-lsp.trace.server": {
                     "scope": "window",
                     "type": "string",
                     "enum": [
