@@ -2,6 +2,16 @@
 
 ## [Unreleased]
 
+## [0.4.0] - 2026-12-10
+
+### Added
+
+- Format documents with the RTLola formatter ("Format Document")
+
+### Changed
+
+- update to current RTLola language
+
 ## [0.3.0] - 2023-10-17
 
 - fixed error that started a LS for every open RTLola file
@@ -45,10 +55,11 @@
 
 - Initial release
 
-[unreleased]: https://github.com/MalteSchledjewski/vscode-rtlola/compare/v0.3.0...HEAD
+[unreleased]: https://github.com/MalteSchledjewski/vscode-rtlola/compare/v0.4.0...HEAD
 [0.0.1]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.0.1
 [0.0.2]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.0.2
 [0.0.3]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.0.3
 [0.1.0]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.1.0
 [0.2.0]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.2.0
 [0.3.0]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.3.0
+[0.4.0]: https://github.com/MalteSchledjewski/vscode-rtlola/releases/tag/v0.4.0

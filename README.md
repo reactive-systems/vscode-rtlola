@@ -27,12 +27,13 @@ This extension provides support for the stream-based specification language [RTL
   - `.agg_exactly`, `.agg_exactly_discrete`
     ![agg_exactly and agg_exactly_discrete snippet animation](https://github.com/MalteSchledjewski/vscode-rtlola/raw/main/images/snippets_agg_exactly_agg_exactly_discrete.apng)
   - `if`
-    ![if snippet animation](https://github.com/MalteSchledjewski/vscode-rtlola/raw/main/images/snippets_offset.apng)
+    ![if snippet animation](https://github.com/MalteSchledjewski/vscode-rtlola/raw/main/images/snippets_if.apng)
 
 - inlay hints showing the inferred types
 - go to definition
 - show errors
 - information on hover
+- formatting ("Format Document")
 
 ---
 
@@ -47,9 +48,10 @@ input velo
 
 ## Release Notes
 
-## [0.3.0] - 2023-10-17
+## [0.4.0] - 2026-12-10
 
-- fixed error that started a LS for every open RTLola file
+- format documents with the RTLola formatter ("Format Document")
+- highlighting for tags, tuple aliases of inputs and the new aggregation options
 - update to current RTLola language
 
 Read the [full changelog](https://github.com/MalteSchledjewski/vscode-rtlola/blob/main/CHANGELOG.md)
