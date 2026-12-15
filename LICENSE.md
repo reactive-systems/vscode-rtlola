@@ -1,4 +1,4 @@
-Copyright (c) CISPA – Helmholtz-Zentrum für Informationssicherheit gGmbH. Authors: Florian Kohn, Malte Schledjewski
+Copyright (c) CISPA – Helmholtz-Zentrum für Informationssicherheit gGmbH. Authors: Florian Kohn, Frederik Scheerer, Malte Schledjewski
 
 All rights reserved.
 
